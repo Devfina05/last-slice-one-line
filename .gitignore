@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+transcripts.tar.gz
+prompt.txt
+*.pyc
+__pycache__/
